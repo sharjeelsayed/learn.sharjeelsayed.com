@@ -182,6 +182,7 @@ Contents:
                 https://github.com/prakhar1989/awesome-courses (📚 List of awesome university courses for learning Computer Science! )
                 https://learn-anything.xyz/computer-science
                 https://matt.might.net/articles/what-cs-majors-should-know (What every computer science major should know )
+                https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists (Book list for streetfighting computer scientists)
                 https://ocw.mit.edu/courses/find-by-topic/#cat=engineering&subcat=computerscience
                 https://omscs.gatech.edu (Georgia Tech Online Master of Science in Computer Science (OMSCS) College of Computing)
                 https://samwho.dev/big-o (A visual introduction to big O notation )
@@ -3475,6 +3476,7 @@ Contents:
             iOS:
                 Sources:
                     https://github.com/FifiTheBulldog/ios-settings-urls (A collection of iOS Settings URLs)
+                    https://github.com/mjmirza/app-store-compliance (Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 112 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.)
                     https://github.com/sindresorhus/Actions (https://sindresorhus.com/actions ⚙️ Supercharge your shortcuts )
                     https://github.com/xtool-org/xtool (https://xtool.sh/documentation/xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.)
                     https://routinehub.co (RoutineHub is a growing community around automating Apple iPhones and iPads with Siri Shortcuts.)
