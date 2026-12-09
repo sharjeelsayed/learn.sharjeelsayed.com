@@ -1802,15 +1802,14 @@ Contents:
                     https://share.google/aimode/ZqV3KLyA2TWr7jCwK (Google AI Mode: Best way to learn aws)
                     https://www.freecodecamp.org/news/free-107-hour-aws-cloud-project-bootcamp (Free 107-Hour AWS Cloud Project Bootcamp)
 
-                Ultimate AWS Certified Solutions Architect Associate 2026 by Stephane Maarek:
+                Ultimate AWS Certified Solutions Architect Associate 2027 by Stephane Maarek:
                     https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03
                     https://courses.datacumulus.com/downloads/certified-solutions-architect-pn9 (AWS Certified Solutions Architect Associate Code & Slides)
                     https://courses.datacumulus.com (Discount codes for the Course)
 
-                AWS Certified Solutions Architect Associate SAA-C03 Practice Exams 2023 by Jon Bonso:
+                AWS Certified Solutions Architect Associate SAA-C03 Practice Exams 2026 by Jon Bonso:
                     https://portal.tutorialsdojo.com/product/aws-certified-solutions-architect-associate-practice-exams
-                    https://www.udemy.com/course/aws-certified-solutions-architect-associate-amazon-practice-exams-saa-c02
-                    https://tutorialsdojo.com/aws-certified-solutions-architect-associate-saa-c02
+                    https://portal.tutorialsdojo.com/product/aws-certified-solutions-architect-associate-video-course (AWS Certified Solutions Architect Associate SAA-C03 Video Course 2026)
                     http://slack.tutorialsdojo.com
 
                 Ultimate AWS Certified Developer Associate 2026 DVA-C02 by Stephane Maarek:
