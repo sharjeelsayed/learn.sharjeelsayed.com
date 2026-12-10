@@ -1812,6 +1812,16 @@ Contents:
                     https://portal.tutorialsdojo.com/product/aws-certified-solutions-architect-associate-video-course (AWS Certified Solutions Architect Associate SAA-C03 Video Course 2026)
                     http://slack.tutorialsdojo.com
 
+                AWS Certified Solutions Architect - Associate (SAA-C03) by James Lee:
+                    https://learn.cantrill.io/courses/enrolled/3028178
+                    https://learn.cantrill.io/p/aws-certified-solutions-architect-professional (AWS Certified Solutions Architect - Professional by Adrian Cantrill)
+                    https://discord.com/channels/1191146976847351970 (TechStudyDiscord by Adrian Cantrill)
+                    https://cantrill.io.i-aws.cloud (Statistics about Adrian Cantrill's courses)
+                    Legacy outdated AWS course by Adrian Cantrill:
+                        https://learn.cantrill.io/courses/1820301 (legacy outdated course by Adrian Cantrill)
+                        https://github.com/acantril/aws-sa-associate-saac03 (GitHub repo for the legacy outdated course by Adrian Cantrillhttps://learn.cantrill.io/courses/1820301)
+                        https://github.com/alozano-77/AWS-SAA-C02-Course (Personal notes for SAA-C02 test from: https://learn.cantrill.io)
+
                 Ultimate AWS Certified Developer Associate 2026 DVA-C02 by Stephane Maarek:
                     https://www.udemy.com/course/aws-certified-developer-associate-dva-c01
                     https://courses.datacumulus.com/downloads/certified-developer-k92 (AWS Certified Developer Associate Code & Slides)
@@ -1827,14 +1837,6 @@ Contents:
                 AWS Courses by Andrew Brown of ExamPro
                     https://youtu.be/c3Cn4xYfxJY?si=At47-Fh8EXyrZJUd (AWS Solutions Architect Associate Certification (SAA-C03) – Full Course to PASS the Exam by Andrew Brown of ExamPro, freecodecamp.org)
                     https://youtu.be/hyEw7dQ9-JE?si=uKnmUgTqvBDTSoNA (AWS Solutions Architect Professional (SAP-C02) Certification Course – Pass the Exam!)
-
-                AWS Certified Solutions Architect - Associate (SAA-C03) by James Lee:
-                    https://learn.cantrill.io/courses/enrolled/3028178 (AWS Certified Solutions Architect - Associate (SAA-C03) by James Lee)
-                    https://github.com/acantril/aws-sa-associate-saac03 (GitHub repo for https://learn.cantrill.io/p/aws-certified-solutions-architect-associate-saa-c03)
-                    https://github.com/alozano-77/AWS-SAA-C02-Course (Personal notes for SAA-C02 test from: https://learn.cantrill.io)
-                    https://discord.com/channels/1191146976847351970 (TechStudyDiscord by Adrian Cantrill)
-                    https://cantrill.io.i-aws.cloud (Statistics about Adrian Cantrill's courses)
-                    hhttps://learn.cantrill.io/courses/1820301 (legacy course by Adrian Cantrill)
 
                 VPC:
                     https://notes.kodekloud.com/docs/AWS-Networking-Fundamentals (AWS Networking Fundamentals Notes by KodeKloud)
@@ -3477,6 +3479,7 @@ Contents:
                     https://github.com/FifiTheBulldog/ios-settings-urls (A collection of iOS Settings URLs)
                     https://github.com/mjmirza/app-store-compliance (Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 112 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.)
                     https://github.com/sindresorhus/Actions (https://sindresorhus.com/actions ⚙️ Supercharge your shortcuts )
+                    https://github.com/tiann/iDroid (Run iOS 27 as an App on Android )
                     https://github.com/xtool-org/xtool (https://xtool.sh/documentation/xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.)
                     https://routinehub.co (RoutineHub is a growing community around automating Apple iPhones and iPads with Siri Shortcuts.)
                     https://youtu.be/YnuDkZ9UM6U?si=RXrxYeHkggFPZ8Tu (Charging Compatibility Test of iPhone 17 Pro Max (Complete Version) by ChargerLAB)
