@@ -173,7 +173,6 @@ Contents:
             Tutorials:
                 https://begriffs.com/posts/2017-04-13-longterm-computing-reading.html (Good books for deep hacks)
                 https://docs.google.com/spreadsheets/d/1zfw8nPvJeewxcFUBpKUKmAVE8PjnJI7H0CKimdQXxr0/htmlview (Stanford CS Curriculum)
-                https://github.com/cs-books/influential-cs-books (Most influential books on Computer Science/programming)
                 https://github.com/Developer-Y/cs-video-courses (List of Computer Science courses with video lectures.)
                 https://github.com/ForrestKnight/open-source-cs (https://www.youtube.com/watch?v=NyOvFSP_IpQ This is a curated list of free courses from reputable universities like MIT, Stanford, and Princeton that satisfy the same requirements as an undergraduate Computer Science degree, minus general education.)
                 https://github.com/mvillaloboz/open-source-cs-degree (The Open-Source Computer Science Degree)
@@ -216,7 +215,6 @@ Contents:
 
             SICP Online:
                 http://sarabander.github.io/sicp (Unofficial Texinfo Format 2.andresraba6.6)
-                https://opendocs.github.io/sicp/sicp.pdf (Unofficial Texinfo Format 2.andresraba6.6)
                 https://xuanji.appspot.com/isicp (Interactive Structure and Interpretation of Computer Programs)
 
             SICP MIT 6.001:
@@ -253,7 +251,6 @@ Contents:
                 https://devecosystem-2025.jetbrains.com (The State of Developer Ecosystem 2025)
                 https://devtoolstips.org (154 DevTools Tips)
                 https://devurls.com (Developer news aggregator)
-                https://docs.google.com/spreadsheets/d/1gIRjeB1Y_AMvtmJsZWl_dNMDJ7lPSIxiVUYyEvrP5P4/htmlview?usp=sharing&sle=true (Popular Programming Podcast episodes)
                 https://en.wikipedia.org/wiki/Camel_case (Camel case naming convention)
                 https://github.com/aws/amazon-q-developer-cli (https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/command-line-installing.html ✨ Agentic chat experience in your terminal. Build applications using natural language.)
                 https://github.com/backstage/backstage (https://backstage.io Backstage is an open platform for building developer portals)
@@ -376,7 +373,6 @@ Contents:
                     https://missing.csail.mit.edu (The Missing Semester of Your CS Education)
                     https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/index.htm (Introduction to Electrical Engineering and Computer Science I)
                     https://people.freebsd.org/~lstewart/articles/cpumemory.pdf (What Every Programmer Should Know About Memory)
-                    https://samwho.dev/numbers (Latency Numbers Every Programmer Should Know)
                     https://themodernsoftware.dev (Large language models have changed software development from a primarily manual coding process into one where developers collaborate with increasingly capable coding agents. This shift requires new ways of defining intent, structuring work, and coordinating tools so that agents can contribute effectively across complex software projects. https://github.com/mihail911/modern-software-dev-assignments )
                     https://wizardzines.com/comics (programming zines by Julia Evans)
                     https://www.makingsoftware.com (A reference manual for people who design and build software.)
@@ -399,7 +395,6 @@ Contents:
                     https://youtu.be/gmuTjeQUbTM?si=ac2VSl15lkONkbjZ (Harvard CS50 (2026) – Full Computer Science University Course by freeCodeCamp.org and CS50)
 
                 Introduction to Computer Science and Programming Using Python , MIT
-                    https://www.edx.org/course/introduction-computer-science-mitx-6-00-1x-11
 
                 How to Design Programs, Second Edition
                     http://www.htdp.org/2018-01-06/Book
@@ -519,7 +514,6 @@ Contents:
 
             Books and Courses:
                 Lecture notes by László Lovász:
-                    http://www.cs.elte.hu/~lovasz/dmbook.ps
 
                 Mathematics for Computer Science , MIT:
                     https://courses.csail.mit.edu/6.042/spring17/mcs.pdf
@@ -634,7 +628,6 @@ Contents:
 
                 Networking for Systems Administrators (2015) by Michael W Lucas.mobi:
                     https://www.amazon.com/Networking-Systems-Administrators-Mastery-Book-ebook/dp/B00STLTH74
-                    https://mwlucas.gumroad.com/l/XfZsR
                     https://mwl.io/nonfiction/networking#n4sa
 
                 Unix Network Programming, Volume 1: The Sockets Networking API (3rd Edition)
@@ -675,7 +668,7 @@ Contents:
                 https://github.com/dttung2905/kafka-in-production (📚 Tech blogs & talks by companies that run Kafka in production)
                 https://github.com/huachaohuang/awesome-dbdev (Awesome materials about database development.)
                 https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials (The Grand Complete Data Science Guide With Videos And Materials)
-                https://github.com/microsoft/data-science-for-beginners (Data science for beginners - a curriculum . 10 weeks, 20 lessons, data science for all! https://microsoft.github.io/data-science-for-beginners)
+                https://github.com/microsoft/data-science-for-beginners (Data science for beginners - a curriculum . 10 weeks, 20 lessons, data science for all! )
                 https://github.com/neilotoole/sq (sq is a command line tool that provides jq-style access to structured data sources: SQL databases, or document formats like CSV or Excel. It is the lovechild of sql+jq. https://sq.io)
                 https://github.com/pingcap/awesome-database-learning (A list of learning materials to understand databases internals)
                 https://news.ycombinator.com/item?id=13417326 (Ask HN: what is the best online resource to learn advanced sql?)
@@ -710,7 +703,6 @@ Contents:
                     https://archive.org/details/UCBerkeley_Course_Computer_Science_186
 
                 Stanford's Databases MOOC
-                    https://cs.stanford.edu/people/widom/DB-mooc.html
 
                 Database Design by Caleb Curry
                     https://www.youtube.com/playlist?list=PL_c9BZzLwBRK0Pc28IdvPQizD2mJlgoID
@@ -777,7 +769,6 @@ Contents:
                     https://www.amazon.com/Art-Electronics-Paul-Horowitz/dp/0521809266
 
                 6.002.1x "Circuits and Electronics 1: Basic Circuit Analysis" Based on 6.002 MIT Course
-                    https://courses.edx.org/courses/course-v1:MITx+6.002.1x_1+2T2016/info
 
                 Lessons in Electric Circuits
                     https://www.allaboutcircuits.com/textbook
@@ -830,7 +821,6 @@ Contents:
                 https://github.com/MichaelCade/90DaysOfDevOps (This repository is my documenting repository for learning the world of DevOps)
                 https://github.com/microsoft/code-with-engineering-playbook (This is the playbook for "code-with" customer or partner engagements)
                 https://github.com/milanm/DevOps-Roadmap (https://newsletter.techworld-with-milan.com DevOps Roadmap for 2026. with learning resources)
-                https://github.com/nmarus/docker-devops-box (Portable DevOps environment in Docker)
                 https://github.com/Pradumnasaraf/DevOps (https://devops.pradumnasaraf.dev I created this repository to keep my learning, notes, and code in one place for various tools in DevOps. Now, it's helping thousands of learners, practitioners, and professionals every day in their DevOps journey.)
                 https://github.com/Tikam02/DevOps-Guide (Development to Production all configurations with basic notes to debug efficiently.)
                 https://github.com/topics/devops?o=desc&s=stars
@@ -842,7 +832,6 @@ Contents:
                 https://news.ycombinator.com/item?id=29251343 (Ask HN: What is the fastest way to ramp up on DevOps, k8 and GCP?)
                 https://octopus.com/blog/devops-reading-list ( The DevOps reading list: Choosing your next DevOps book )
                 https://prepare.sh/articles/devops-job-market-trends-2025 (DevOps Job Market Trends [2025])
-                https://prepare.sh/engineering/devops (I scraped all DevOps Interview Questions for Meta, Amazon, Google, Yahoo.)
                 https://prepare.sh/trends?category=devops (Job Market Trends for DevOps)
                 https://roadmap.sh/devops (Step by step guide for DevOps, SRE or any other Operations Role in 2025)
                 https://share.google/aimode/J21iFyJhcu2OtCpI4 (Gemini AI : What to learn for devops engineer)
@@ -927,7 +916,6 @@ Contents:
 
                 Building Secure & Reliable Systems
                     https://google.github.io/building-secure-and-reliable-systems
-                    https://sre.google/static/pdf/building_secure_and_reliable_systems.pdf
 
         SysAdmin:
             Sources:
@@ -1031,7 +1019,6 @@ Contents:
                     https://www.amazon.com/How-Linux-Works-Brian-Ward-ebook/dp/B07X7S1JMB
 
                 Introduction to Linux by The Linux Foundation
-                    https://www.edx.org/course/introduction-to-linux
 
                 The Linux Command Line by William Shotts
                     https://linuxcommand.org/tlcl.php
@@ -1126,7 +1113,7 @@ Contents:
             Tools:
                 https://explainshell.com (write down a command-line to see the help text that matches each argument)
                 https://gist.github.com/steinwaywhw/a4cd19cda655b8249d908261a62687f8 (One Liner to Download the Latest Release from Github Repo)
-                https://github.com/ajeetdsouza/zoxide (https://crates.io/crates/zoxide A smarter cd command. Supports all major shells. )
+                https://github.com/ajeetdsouza/zoxide ( A smarter cd command. Supports all major shells. )
                 https://github.com/akinomyoga/ble.sh (Bash Line Editor―a line editor written in pure Bash with syntax highlighting, auto suggestions, vim modes, etc. for Bash interactive sessions. )
                 https://github.com/atuinsh/atuin (https://atuin.sh ✨ Magical shell history)
                 https://github.com/bgreenwell/doxx (https://bgreenwell.github.io/doxx/doxx Expose the contents of .docx files without leaving your terminal. Fast, safe, and smart — no Office required! )
@@ -1264,7 +1251,6 @@ Contents:
 
             Tools:
                 https://github.com/Atlas-OS/Atlas (https://atlasos.net 🚀 An open and lightweight modification to Windows, designed to optimize performance, privacy and usability. )
-                https://github.com/Awesome-Windows/Awesome (💻 🎉 An awesome & curated list of best applications and tools for Windows.)
                 https://github.com/ChrisTitusTech/winutil (Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates)
                 https://github.com/DavidXanatos/TaskExplorer (https://xanasoft.com Power full Task Manager )
                 https://github.com/dockur/windows (Windows inside a Docker container.)
@@ -1289,7 +1275,6 @@ Contents:
 
                 Windows Internals, Part 1: System architecture, processes, threads, memory management, and more (7th Edition):
                     https://www.amazon.com/Windows-Internals-Part-architecture-management/dp/0735684189
-                    https://docs.microsoft.com/en-us/sysinternals/learn/windows-internals
 
         Powershell:
             Sources:
@@ -1409,7 +1394,6 @@ Contents:
             Sources:
                 https://blog.stackademic.com/nginx-vs-caddy-vs-traefik-in-2026-i-ran-all-three-under-real-production-load-64e412f4062b (Nginx vs Caddy vs Traefik in 2026 — I Ran All Three Under Real Production Load)
                 https://cloud.redhat.com/blog/top-open-source-kubernetes-security-tools-of-2021 (Top Open Source Kubernetes Security Tools of 2021)
-                https://docs.aws.amazon.com/prescriptive-guidance/latest/containers-provision-eks-clusters-terraform/welcome.html (Provisioning production-ready Amazon EKS clusters using Terraform)
                 https://github.com/ahmetb/kubernetes-network-policy-recipes (Example recipes for Kubernetes Network Policies that you can just copy paste)
                 https://github.com/alexellis/k3sup (bootstrap Kubernetes with k3s over SSH < 1 min 🚀)
                 https://github.com/devtron-labs/devtron (Devtron is an integrated Kubernetes distribution which bundles Argo, Grafana, Helm, Keda, Prometheus and more, saving you the effort of integrating yourself)
@@ -1503,7 +1487,6 @@ Contents:
                 https://github.com/zegl/kube-score (https://kube-score.com Kubernetes object analysis with recommendations for improved reliability and security)
                 https://k8syaml.com (Kubernetes YAML Generator)
                 https://kompose.io (A conversion tool to go from Docker Compose to Kubernetes)
-                https://www.fyck.io/resources/kubernetes-tools (A curated directory of Kubernetes tools and resources)
                 https://www.kubecost.com (Kubecost provides real-time cost visibility and insights for teams using Kubernetes, helping you continuously reduce your cloud costs.)
                 https://www.reddit.com/r/kubernetes/comments/1849egq/must_have_kubernetes_cluster_addons (Must have Kubernetes cluster addons?)
 
@@ -1571,7 +1554,6 @@ Contents:
                     https://github.com/mmumshad/kubernetes-the-hard-way
                     https://join.slack.com/t/kodekloud/shared_invite/zt-dkvyibo4-A4JPw459fFtqv7OeR7Qg7w (kodekloud.slack.com)
                     https://kodekloud.com/p/certified-kubernetes-administrator-with-practice-tests
-                    https://kodekloud.com/p/json-path-quiz (JSON PATH Quiz- FREE COURSE)
                     https://kodekloud.com/pages/community (KodeKloud Community)
                     https://kodekloud.com/purchase?product_id=1521961&coupon_code=UDEMYSTUDENT1718 (Labs - Certified Kubernetes Administrator with Practice Tests)
                     https://notes.kodekloud.com/docs/AWS-EKS (AWS EKS Notes)
@@ -1644,7 +1626,6 @@ Contents:
                 https://discuss.kubernetes.io (The official Kubernetes Discourse instance)
                 https://docs.google.com/forms/d/e/1FAIpQLSfdsupDfOWBtNVvVvXED6ULxtR4UIsYGCH_cQcRr0VcG1ZqQQ/viewform (https://istio.slack.com)
                 https://github.com/palark/awesome-devops-telegram (Telegram channels & groups about DevOps, SRE, and Platform Engineering.)
-                https://kubernauts-slack-join.herokuapp.com
                 https://slack.k8s.io
                 https://t.me/learnk8s (Telegram channel for learning Kubernetes)
                 https://www.fb.com/groups/kubernetes.users
@@ -1659,7 +1640,6 @@ Contents:
                     https://www.amazon.com/Kubernetes-Book-Nigel-Poulton/dp/1916585000
                     https://leanpub.com/thekubernetesbook
                     https://github.com/nigelpoulton/TheK8sBook (YAML files for use with The Kubernetes Book)
-                    https://nigelpoulton.com/for-individuals (Nigel's learning Roadmap:7 Steps to learn Kubernetes and Docker)
 
                 Argo CD Essential Guide for End Users with Practice by Muhammad Abusaa:
                     https://www.udemy.com/course/argo-cd-essential-guide-for-end-users-with-practice
@@ -1712,7 +1692,6 @@ Contents:
 
         AWS:
             Sources:
-                https://adayinthelifeof.nl/2020/05/20/aws.html (A List of One-sentence Descriptions of AWS Services)
                 https://aws.amazon.com/blogs (AWS Blog)
                 https://aws.amazon.com/blogs/architecture/top-architecture-blog-posts-of-2024 (Top Architecture Blog Posts of 2024)
                 https://aws.amazon.com/blogs/devops/the-most-visited-devops-and-developer-productivity-blog-posts-in-2024-copy (The most visited DevOps and Developer Productivity blog posts in 2024)
@@ -1727,7 +1706,6 @@ Contents:
                 https://d1.awsstatic.com/whitepapers/building_an_aws_perimeter.pdf (Building an AWS Perimeter)
                 https://dev.to/aws-heroes (This is a collection of articles written by AWS Heroes.)
                 https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-filter.html (Filter AWS CLI output)
-                https://docs.aws.amazon.com/prescriptive-guidance/latest/containers-provision-eks-clusters-terraform/welcome.html (Provisioning production-ready Amazon EKS clusters using Terraform)
                 https://docs.aws.amazon.com/wellarchitected/latest/framework (AWS Well-Architected Framework)
                 https://github.com/1debit/alternat (High availability implementation of AWS NAT instances.)
                 https://github.com/4ndersonLin/awesome-cloud-security (Awesome Cloud Security Resources)
@@ -1865,7 +1843,6 @@ Contents:
                     https://plazagonzalo.medium.com/aws-solutions-architect-associate-course-4eafb910088d (Complete Course for the AWS Solutions Architect-Associate Certification (SAA-C03))
                     https://skillbuilder.aws/learn/U89MJTNSM8/aws-wellarchitected-foundations (AWS Well-Architected Foundations)
                     https://www.awsgeek.com (Cloud Diagrams & Notes)
-                    https://www.exam-answer.com/amazon (Exams from Amazon)
                     https://www.examtopics.com/exams/amazon (AWS Exam Practice Questions.Highest ranked site for AWS practice exams)
                     https://www.freecram.net/vendor/Amazon.html (Free Amazon Certifications Exam Questions)
                     https://www.reddit.com/r/AWSCertifications/comments/1d5kkuw/aws_certified_solutions_architect_associate (AWS Certified Solutions Architect Associate (SAA-C03) Resources)
@@ -1940,7 +1917,6 @@ Contents:
                 https://learn.cantrill.io/courses/category/azure (Azure Courses by James Lee)
                 https://learn.microsoft.com/en-us/azure/architecture/aws-professional/services (AWS to Azure services comparison)
                 https://www.examtopics.com/exams/microsoft (List of all Microsoft exams)
-                https://www.pluralsight.com/partners/microsoft/azure (Build new Azure skills your way )
                 https://www.reddit.com/r/AWSCertifications/comments/uqp9ak/is_there_a_cantrillequivalent_to_an_azure_course (Is there a Cantrill-equivalent to an Azure course?)
                 https://www.reddit.com/r/AZURE/search/?q=course&restrict_sr=on&t=year
                 https://www.whizlabs.com/blog/azure-certifications-path ( Microsoft Azure Certifications Path )
@@ -2033,7 +2009,6 @@ Contents:
             Sources:
                 https://dev-sec.io (devops + security Server Hardening Automation Using Ansible)
                 https://discord.com/invite/sMJjuXb
-                https://docs.ansible.com/ansible
                 https://galaxy.ansible.com
                 https://github.com/ansible/ansible-lint (checks playbooks for practices and behaviour that could potentially be improved.)
                 https://github.com/Artemmkin/infrastructure-as-code-tutorial
@@ -2064,7 +2039,6 @@ Contents:
                     https://learning.oreilly.com/videos/ansible-advanced/9781789136470
 
                 Ansible Certification Preparation Course by Mumshad Mannambeth
-                    https://kodekloud.com/p/ansible-certification
 
                 Ansible tutorial
                     https://github.com/leucos/ansible-tuto
@@ -2301,7 +2275,6 @@ Contents:
                 https://github.com/EvanLi/Github-Ranking (⭐Github Ranking⭐ Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily.)
                 https://github.com/topics/git?o=desc&s=stars
                 https://github.com/toptal/gitignore.io (Create useful .gitignore files for your project )
-                https://graphite.dev/blog/why-ban-merge-commits (Why large companies and fast-moving startups are banning merge commits)
                 https://jvns.ca/blog/2024/02/16/popular-git-config-options (Popular Git config options by Julia Evans)
                 https://news.ycombinator.com/item?id=21189256 (99% of the Git commands you'll need at work, demonstrated in a single script (bitbucket.org))
                 https://news.ycombinator.com/item?id=39400352 (Popular Git config options (jvns.ca))
@@ -2326,7 +2299,7 @@ Contents:
                 https://github.com/dandavison/delta (A viewer for git and diff output)
                 https://github.com/earwig/git-repo-updater (A console script that allows you to easily update multiple git repositories at once)
                 https://github.com/extrawurst/gitui (Blazing 💥 fast terminal-ui for git written in rust 🦀)
-                https://github.com/f/git-rewrite-commits (https://blog.fka.dev/git-rewrite-commits AI-powered git commit message rewriter using Ollama or GPT)
+                https://github.com/f/git-rewrite-commits ( AI-powered git commit message rewriter using Ollama or GPT)
                 https://github.com/gabrie30/ghorg (Quickly clone an entire org/users repositories into one directory - Supports GitHub, GitLab, Bitbucket, and more)
                 https://github.com/git-bug/git-bug (Distributed, offline-first bug tracker embedded in git)
                 https://github.com/git-up/GitUp (The Git interface you've been missing all your life has finally arrived. http://gitup.co)
@@ -2357,7 +2330,6 @@ Contents:
 
             Books and Courses:
                 Git Tutorials:
-                    https://about.gitlab.com/images/press/git-cheat-sheet.pdf (Git Cheat Sheet)
                     https://beej.us/guide/bggit (Beej's Guide to Git)
                     https://blog.gitbutler.com/git-tips-and-tricks (Git Tips and Tricks)
                     https://blog.gitbutler.com/how-git-core-devs-configure-git (How Core Git Developers Configure Git by Scott Chacon)
@@ -2480,7 +2452,6 @@ Contents:
                 https://github.com/topics/vimrc?o=desc&s=stars (Vimrc)
                 https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=vim%20&sort=byPopularity&type=all (Vim)
                 https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=vimrc%20&sort=byPopularity&type=all (Vimrc)
-                https://laymanclass.com/vim-essential-setup-to-boost-your-productivity (Vim Essential Setup to boost your productivity)
                 https://news.ycombinator.com/item?id=15400037 (Interactive Vim tutorial)
                 https://news.ycombinator.com/item?id=2936670 (Learn Vim Progressively)
                 https://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim/1220118#1220118 (What is your most productive shortcut with Vim?)
@@ -2677,7 +2648,6 @@ Contents:
                 https://github.com/BishopFox/cloudfox (Open source command line tool created to help penetration testers and other offensive security professionals find exploitable  attack paths in cloud infrastructure)
                 https://github.com/BushidoUK/Ransomware-Tool-Matrix (https://blog.bushidotoken.net/2024/08/the-ransomware-tool-matrix.html A resource containing all the tools each ransomware gangs uses)
                 https://github.com/cloudflare/security-audit-skill (A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings)
-                https://github.com/Cryakl/Ultimate-RAT-Collection (For educational purposes only, exhaustive samples of 450+ classic/modern trojan builders including screenshots. )
                 https://github.com/cugu/awesome-forensics ( A curated list of awesome forensic analysis tools and resources http://cugu.github.io/awesome-forensics )
                 https://github.com/desbma/shh (Systemd Hardening Helper - Automatic systemd service hardening guided by strace profiling )
                 https://github.com/devsecops/awesome-devsecops (https://www.devsecops.org An authoritative list of awesome devsecops tools with the help from community experiments and contributions.)
@@ -2706,7 +2676,7 @@ Contents:
                 https://github.com/prowler-cloud/prowler (https://prowler.pro Prowler is an Open Source Security tool for AWS, Azure and GCP to perform Cloud Security best practices assessments, audits, incident response, compliance, continuous monitoring, hardening and forensics readiness. Includes CIS, NIST 800, NIST CSF, CISA, FedRAMP, PCI-DSS, GDPR, HIPAA, FFIEC, SOC2, GXP, Well-Architected Security, ENS and more.)
                 https://github.com/qeeqbox/social-analyzer (API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \ websites)
                 https://github.com/robertdavidgraham/masscan (TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.)
-                https://github.com/sherlock-project/sherlock (🔎 Hunt down social media accounts by username across social networks https://sherlock-project.github.io)
+                https://github.com/sherlock-project/sherlock (🔎 Hunt down social media accounts by username across social networks )
                 https://github.com/smicallef/spiderfoot (https://www.intel471.com SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. )
                 https://github.com/soxoj/maigret (https://maigret.readthedocs.io/en/latest 🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites )
                 https://github.com/stamparm/maltrail (Malicious traffic detection system )
@@ -2774,7 +2744,6 @@ Contents:
                     https://www.amazon.com/Penetration-Testing-Hands-Introduction-Hacking/dp/1593275641
 
                 Offensive Computer Security Spring 2014 Homepage Florida State University
-                    http://www.cs.fsu.edu/~redwood/OffensiveComputerSecurity
 
                 Offensive Security Certified Professional
                     https://www.offensive-security.com/pwk-oscp
@@ -2926,7 +2895,7 @@ Contents:
                 https://indiegoodies.com (iOS and macOS apps that enrich lives and boost productivity)
                 https://isapplesiliconready.com (The complete guide for MacOS Apps Optimized for Apple Silicon Macs and the M1 Processor)
                 https://iterm2.com/documentation-shell-integration.html (iTerm2 Shell Integration)
-                https://macfuse.github.io( https://github.com/macfusemac macFUSE is a software package that adds support for FUSE file systems to macOS. FUSE file systems run in user space, which makes them easier to develop, safer to run, and more flexible than conventional file systems. )
+                https://macfuse.github.io(  macFUSE is a software package that adds support for FUSE file systems to macOS. FUSE file systems run in user space, which makes them easier to develop, safer to run, and more flexible than conventional file systems. )
                 https://macmenubar.com (A curated directory of 850+ Mac menu bar apps)
                 https://monodraw.helftone.com (Powerful ASCII art editor designed for the Mac)
                 https://news.ycombinator.com/item?id=19515627 (Ask HN: What are your favorite utility desktop apps?)
@@ -3012,7 +2981,6 @@ Contents:
                 https://help.obdev.at/littlesnitch5/ref-lsrules-file-format
                 https://oisd.nl/setup/littlesnitch (Add the oisd blocklist to Little Snitch)
                 https://pgl.yoyo.org/adservers/news.php#littlesnitch-rule-group-subscriptions
-                https://weekly.elfitz.com/2019/02/12/block-ads-and-trackers-on-your-mac-with-little-snitch (Block ads and trackers on your Mac with Little Snitch)
                 https://www.obdev.at/products/littlesnitch (Macos Firewall App)
 
         Dotfiles:
@@ -3036,7 +3004,6 @@ Contents:
                 https://github.com/afontcu/awesome-learning (A curated list of awesome learning material)
                 https://github.com/ahmedtariq01/Cloud-DevOps-Learning-Resources (This repo includes Books and imp notes related to GCP, Azure, AWS, Docker, K8s, and DevOps. More, exam and interview prep notes.)
                 https://github.com/averygan/reclip (Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.)
-                https://github.com/cloudcommunity/Free-Certifications (A curated list of free courses & certifications.)
                 https://github.com/gerryguy311/CyberProfDevelopmentCovidResources
                 https://github.com/JanVanRyswyck/awesome-talks (Awesome online talks and screencasts )
                 https://github.com/joseadanof/awesome-cloudnative-trainings (Awesome Trainings from Cloud Native Computing Foundation Projects and Kubernetes related software)
@@ -3052,7 +3019,6 @@ Contents:
                 https://lbry.com/news/20000-illegal-college-lectures-rescued
                 https://learn-anything.xyz (Learn Anything is a learning platform that organizes knowledge in a social way.)
                 https://learning.oreilly.com
-                https://lifehacker.com/tag/lifehacker-u
                 https://news.ycombinator.com/item?id=10644518 (Ask HN: What's your favorite online course?)
                 https://news.ycombinator.com/item?id=13867016 (Ask HN: Which Berkeley Courses Should I Archive?)
                 https://news.ycombinator.com/item?id=14570002 (Startup School 2017 Presentations (startupschool.org))
@@ -3132,7 +3098,6 @@ Contents:
                 https://codapi.org/sql (SQL Polyglot is a quick way to see if a particular SQL feature is supported in different database systems. Write a query and see it run anywhere from PostgreSQL to DuckDB without leaving your browser.)
                 https://github.com/drawdb-io/drawdb (https://www.drawdb.app Free, simple, and intuitive online database diagram editor and SQL generator. )
                 https://github.com/whoiskatrin/sql-translator (SQL Translator is a tool for converting natural language queries into SQL code using artificial intelligence. This project is 100% free and open source.)
-                https://gvwilson.github.io/sql-tutorial (SQL for data scientists in 100 queries)
                 https://menial.co.uk/base (The best SQLite database editor for macOS)
                 https://news.ycombinator.com/item?id=23070491 (Here are some other SQL Learning resources I have collected in my note taking Wiki (mostly from HN itself))
                 https://news.ycombinator.com/item?id=23138297 (Advanced SQL and database books and resources (neilwithdata.com))
@@ -3216,7 +3181,6 @@ Contents:
                     https://learning.oreilly.com/videos/python-programming-language/9780134217314
 
                 Advanced Python Mastery by David Beazley
-                    https://github.com/dabeaz-course/python-mastery
 
                 Automate the Boring Stuff with Python by Al Sweigart
                     https://automatetheboringstuff.com/3e
@@ -3376,7 +3340,6 @@ Contents:
                 https://www.udemy.com/course/the-complete-web-development-bootcamp
 
                 CS50's Web Programming with Python and JavaScript
-                https://cs50.edx.org/programs/web
 
         JavaScript:
             Sources:
@@ -3584,7 +3547,7 @@ Contents:
                 https://github.com/TecharoHQ/anubis (https://anubis.techaro.lol Weighs the soul of incoming HTTP requests to stop AI crawlers )
                 https://github.com/Tencent/BrowserSkill (Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.)
                 https://github.com/tencent/Hunyuan3D-2 (High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models.)
-                https://github.com/The-Pocket/Tutorial-Codebase-Knowledge (https://the-pocket.github.io/Tutorial-Codebase-Knowledge Turns Codebase into Easy Tutorial with AI )
+                https://github.com/The-Pocket/Tutorial-Codebase-Knowledge ( Turns Codebase into Easy Tutorial with AI )
                 https://github.com/virattt/ai-hedge-fund (An AI Hedge Fund Team)
                 https://github.com/VoltAgent/awesome-design-md (https://getdesign.md  A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. )
                 https://github.com/wshobson/agents (A collection of production-ready subagents for Claude Code )
@@ -3639,7 +3602,7 @@ Contents:
                     https://spreadsheets-are-all-you-need.ai (Learn how AI works from a real LLM implemented entirely in Excel)
                     https://work.caltech.edu/telecourse (Learning From Data by Caltech's Professor Yaser Abu-Mostafa.)
                     https://www.amazon.com/Artificial-Intelligence-A-Modern-Approach-dp-0134610997/dp/0134610997 (Artificial Intelligence: A Modern Approach (Pearson Series in Artifical Intelligence) 4th Edition by Stuart Russell and Peter Norvig)
-                    https://www.amazon.com/Elements-Statistical-Learning-Prediction-Statistics/dp/0387848576 (https://hastie.su.domains/Papers/ESLII.pdf The Elements of Statistical Learning: Data Mining, Inference, and Prediction, Second Edition (Springer Series in Statistics) 2nd Edition by Trevor Hastie , Robert Tibshirani , Jerome Friedman)
+                    https://www.amazon.com/Elements-Statistical-Learning-Prediction-Statistics/dp/0387848576 ( The Elements of Statistical Learning: Data Mining, Inference, and Prediction, Second Edition (Springer Series in Statistics) 2nd Edition by Trevor Hastie , Robert Tibshirani , Jerome Friedman)
                     https://www.cloudskillsboost.google/paths/118 (Introduction to Generative AI Learning Path)
                     https://www.deeplearning.ai/courses/generative-ai-for-everyone (Generative AI for Everyone Instructed by Andrew Ng)
                     https://www.deeplearningbook.org (Deep Learning (Adaptive Computation and Machine Learning series) by Ian Goodfellow and Yoshua Bengio and Aaron Courville https://www.amazon.com/Deep-Learning-Adaptive-Computation-Machine/dp/0262035618)
@@ -3762,7 +3725,6 @@ Contents:
                 Sources:
                     https://blog.jetbrains.com/idea/2022/10/top-underrated-shortcuts (Top Underrated Shortcuts in IntelliJ IDEA)
                     https://blog.jetbrains.com/platform/2023/02/top-10-plugins-for-intellij-based-ides (Top 10 Plugins for IntelliJ-based IDEs)
-                    https://github.com/XGilmar/JetBrains-reset-trial-app
 
                 Extensions:
                     https://plugins.jetbrains.com/plugin/10080-rainbow-brackets
@@ -3871,7 +3833,6 @@ Contents:
                     https://bytebytego.com (ByteByteGo is a platform that provides reference materials for system design interviews, including visual explanations and simple terms to help you prepare effectively.)
                     https://youtu.be/i7twT3x5yv8?si=4gTY34IV0a4otdSo (System Design Interview: A Step-By-Step Guide by  ByteByteGo)
                     https://github.com/ByteByteGoHq/system-design-101 (https://bytebytego.com/guides Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.)
-                    https://bytes.usc.edu/~saty/courses/docs/data/SystemDesignInterview.pdf (System Design Interview by Alex Xu)
                     https://github.com/liquidslr/system-design-notes (Notes of the book System Desgin Interview - An Insider's Guide https://pagefy-blush.vercel.app/system-design/system-design-interview-by-alex-xu)
 
                 Grokking the System Design Interview:
@@ -3886,7 +3847,6 @@ Contents:
                     https://github.com/bregman-arie/devops-exercises (Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions)
                     https://github.com/Tikam02/DevOps-Guide/blob/master/Interview/Dev-ops-Interview.md (DevOps Interview Questions)
                     https://interviewquestionbank.com/question/position/DevOps%20Engineer (The Ultimate 2025 Interview Question Bank by Beyz)
-                    https://prepare.sh/engineering/devops (I scraped all DevOps Interview Questions for Meta, Amazon, Google, Yahoo.)
 
                 Site Reliability Engineer Interview Preparation Guide
                     https://github.com/mxssl/sre-interview-prep-guide
@@ -3913,7 +3873,6 @@ Contents:
                     https://github.com/neetcode-gh/leetcode (This repo hosts the solutions found on NeetCode.io including the solutions shown on the NeetCode YouTube channel.)
                     https://github.com/Olshansk/interview (Everything you need to prepare for your technical interview)
                     https://github.com/seanprashad/leetcode-patterns (A pattern-based approach for learning technical interview questions https://seanprashad.com/leetcode-patterns)
-                    https://github.com/twowaits/SDE-Interview-Questions (Most comprehensive list 📋 of tech interview questions 📘 of companies scraped from Geeksforgeeks, CareerCup and Glassdoor.)
                     https://github.com/wisdompeak/LeetCode (This repository contains the solutions and explanations to the algorithm problems on LeetCode. Only medium or above are included. All are written in C++/Python and implemented by myself. The problems attempted multiple times are labelled with hyperlinks.)
                     https://github.com/yangshun/tech-interview-handbook (💯 Curated interview preparation materials for busy engineers https://www.techinterviewhandbook.org)
                     https://leetcode.com/list/xi4ci4ig (Blind 75 Must Do Leetcode)
@@ -3981,7 +3940,6 @@ Contents:
         Resume CV and Online Profile:
             Sources:
                 https://blog.pragmaticengineer.com/the-pragmatic-engineers-resume-template (The Pragmatic Engineer's Resume Template by Gergely Orosz)
-                https://bytebreach.com/how-to-write-an-infosec-resume (How to Write an InfoSec Resume)
                 https://gitconnected.com
                 https://github.com/topics/cv?o=desc&s=stars
                 https://github.com/topics/readme?o=desc&s=stars
@@ -4081,7 +4039,6 @@ Contents:
                 https://pinboard.in/u:SharjeelSayed/t:jobs
 
         Job Sites: (Sorted by Alexa Rank)
-                https://stackoverflow.com/jobs (49)
                 https://www.linkedin.com/jobs (57)
                 https://jobs.github.com (62)
                 https://www.naukri.com (441)
@@ -4130,7 +4087,6 @@ Contents:
                 https://sievejobs.com (3,711,141)
                 https://arbeitnow.com/?tags=%5B%22visa%20sponsorship%22%5D (6,208,741)
                 https://remotive.com
-                https://eshsoft.com/jobinator (Search through recent Hacker News job listings, categorized and normalized using a LLM. Updated daily.)
                 https://remoteintech.company
                 https://www.fossjobs.net (This is a job board exclusively for paid free & open source jobs: We only list jobs at organizations that improve and involve FOSS or open hardware projects. )
                 https://map.stapply.ai (Map of Jobs at Top AI Companies | Stapply Job Map)
@@ -4162,16 +4118,13 @@ Contents:
                 https://www.glassdoor.co.in/Salaries/us-devops-salary-SRCH_IL.0,2_IN1_KO3,9.htm (Devops Salaries in United States)
                 https://www.indeed.com/career/cloud-engineer/salaries
                 https://www.indeed.com/career/development-operations-engineer/salaries
-                https://www.payscale.com/research/US/Job=Development_Operations_(DevOps)_Engineer/Salary
 
             Sites:
                 https://careernavigator.naukri.com
-                https://stackoverflow.com/jobs/salary
                 https://vanhack.com/tech-salary-calculator (VanHack Tech Salary Calculator)
                 https://www.glassdoor.co.in/member/home/companies.htm
                 https://www.glassdoor.co.in/Salaries/india-salary-SRCH_IL.0,5_IN115.htm
                 https://www.levels.fyi
-                https://www.payscale.com/research/IN/Country=India/Salary
                 https://www.teamblind.com
 
         Freelancing:
@@ -4249,7 +4202,6 @@ Contents:
                 https://github.com/trekhleb/promote-your-next-startup (Free resources you may use to promote your next startup)
                 https://github.com/Vgraupera/1on1-Questions (Mega List Of 1 On 1 Meeting Questions Compiled From A Variety To Sources)
                 https://github.com/ZachGoldberg/Startup-CTO-Handbook (https://zachgoldberg.com/ctohandbook The Startup CTO's Handbook, a book covering leadership, management and technical topics for leaders of software engineering teams)
-                https://littleblah.com/post/2019-09-01-senior-engineer-checklist (A Senior Engineer's CheckList)
                 https://news.ycombinator.com/item?Id=11209066 (Why You Probably Don'T Need An Mba)
                 https://news.ycombinator.com/item?Id=13207268 (Ask Hn: How Do I Get Freelance Developer Jobs?)
                 https://news.ycombinator.com/item?Id=13855577 (Ask Hn: What Do You Use To Align Your Daily Todos With Your Long Term Goals?)
@@ -4591,17 +4543,15 @@ Contents:
             Sources:
                 http://booksreddit.com (Using data analysis to get best Reddit books suggestions)
                 http://www.openculture.com/free_textbooks (200 Free Textbooks: A Meta Collection)
-                https://annas-archive.org/datasets https://annas-archive.org/torrents https://annas-archive.org/torrents/scihub https://libgen.li/scimag/repository_torrent (Anna's Archive - The largest truly open library in human history. ⭐️ We mirror Sci-Hub and LibGen. We scrape and open-source Z-Lib, OpenLib, and more. 📈 25,608,184 books, 99,902,163 papers — preserved forever)
+                https://annas-archive.org/datasets https://annas-archive.org/torrents https://annas-archive.org/torrents/scihub  (Anna's Archive - The largest truly open library in human history. ⭐️ We mirror Sci-Hub and LibGen. We scrape and open-source Z-Lib, OpenLib, and more. 📈 25,608,184 books, 99,902,163 papers — preserved forever)
                 https://bookauthority.org (Book recommendations by thought leaders)
                 https://bookinsider.gitlab.io (We present you with the top books on Stack Overflow and other popular Stack Exchange sites.)
-                https://docs.google.com/spreadsheets/d/e/2PACX-1vQDca1iI1GgcMwBl65XRvJaAnZOv6sCjmAamy_7cioVMV4U_VnBksgZrIKTe5P4aneEXtion1ZA7iPe/pubhtml (Pinker Book Recommendations)
                 https://en.wikipedia.org/wiki/BBC_list_of_100_%27most_inspiring%27_novels (BBC's 100 Most Inspiring Novels)
                 https://en.wikipedia.org/wiki/Booker_Prize (Booker Prize)
                 https://en.wikipedia.org/wiki/List_of_best-selling_books (List of best-selling books)
                 https://en.wikipedia.org/wiki/List_of_top_book_lists (List of top book lists)
                 https://en.wikipedia.org/wiki/Pulitzer_Prize (Pulitzer Prize)
                 https://en.wikipedia.org/wiki/The_Big_Read (The Big Read was a survey on books carried out by the BBC in the United Kingdom in 2003)
-                https://en.wikipedia.org/wiki/Time%27s_List_of_the_100_Best_Novels (Time's List of the 100 Best Novels)
                 https://fivebooks.com (The best books on everything)
                 https://github.com/laxyapahuja/bunken (A chrome extension to download ebooks directly from Goodreads.)
                 https://hardcover.app (Hardcover is a book recommendation engine that helps you find your next favorite book.)
@@ -4740,7 +4690,7 @@ Contents:
                 https://en.wikipedia.org/wiki/Rolling_Stone%27s_500_Greatest_Songs_of_All_Time (Rolling Stone's 500 Greatest Songs of All Time)
                 https://gist.github.com/kristopherjohnson/9f7e3fe61e595ad7cedc (Generate Brown Noise, White Noise, or Pink Noise using SoX)
                 https://github.com/linsomniac/spotify_to_ytmusic ( Copy playlists and liked music from Spotify to YTMusic Resources)
-                https://github.com/th-ch/youtube-music (https://th-ch.github.io/youtube-music YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader) )
+                https://github.com/th-ch/youtube-music ( YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader) )
                 https://lifehacker.com/the-ultimate-list-of-work-and-study-music-1836284255
                 https://news.ycombinator.com/item?id=11146712 (	AI generated music to improve focus, relaxation and sleep (brain.fm))
                 https://news.ycombinator.com/item?id=12844434 (Music for Programming (musicforprogramming.net))
@@ -4770,8 +4720,6 @@ Contents:
                 https://open.spotify.com/album/6XRukyQYxofq4QbPirgtpc (Brown Noise DLX)
                 https://open.spotify.com/album/6YxOJgSL1EQONuJgyBIPhg (Ambient World by David Arkenstone)
                 https://open.spotify.com/episode/1zbqQ4QcCVTZsEQgbZGAiP (Celestial White Noise | Sleep Better, Reduce Stress, Calm Your Mind or Improve Focus)
-                https://open.spotify.com/genre/asmr-page
-                https://open.spotify.com/genre/study-page
                 https://open.spotify.com/playlist/1raR4ZD2jZH65dbw5wzfnl (SomaFM Drone Zone)
                 https://open.spotify.com/playlist/37i9dQZF1DWXUpC6mczRpA (Mozart Study)
                 https://open.spotify.com/playlist/37i9dQZF1DWZd79rJ6a7lp (Sleep)
@@ -4783,7 +4731,6 @@ Contents:
                 https://open.spotify.com/playlist/37i9dQZF1DX7EF8wVxBVhG (Binaural Beats: Focus)
                 https://open.spotify.com/playlist/37i9dQZF1DX8NTLI2TtZa6 (Intense Studying)
                 https://open.spotify.com/playlist/37i9dQZF1DX8ymr6UES7vc (Rain Sounds)
-                https://open.spotify.com/playlist/4EhmWNBIY0eXfIiPFGExvR (r/ambientmusic Top 25)
                 https://open.spotify.com/playlist/51GTWGAMzL5zt7oUPcxwne (The Perfect Playlist from the AskReddit thread)
                 https://open.spotify.com/playlist/6buS3xfirKekKanY53l2fN (Soma FM Drone Zone & Deep Space One)
                 https://open.spotify.com/playlist/6UvxOYk0PE78QicUlv0V8t (The 50 Best Ambient Albums of All Time)
@@ -4793,7 +4740,6 @@ Contents:
 
             Apple Music:
                 https://music.apple.com/gb/playlist/sleep-sounds/pl.0ef59752c0cd457dbf1391f08cbd936f
-                https://music.apple.com/in/activity/focus/976439521
                 https://music.apple.com/in/playlist/nature-sounds/pl.040f99fdd83542a79b28fc4c13f773bd
                 https://music.apple.com/in/playlist/the-50-best-ambient-albums-of-all-time/pl.ba18e2bcf63048248256a1b5f387f08f
                 https://music.apple.com/station/somafm-drone-zone/ra.1460960905 (Drone Zone on Apple Music)
@@ -4899,7 +4845,6 @@ Contents:
                 https://www.amazon.in/gp/bestsellers/computers/1375419031 (Bestsellers in Keyboards)
                 https://www.amazon.in/gp/bestsellers/computers/1375420031 (Bestsellers in Mice)
                 https://www.logitech.com/en-in/products/keyboards/mx-keys-mini.920-010506.html (MX Keys Mini)
-                https://www.logitech.com/en-us/products/mice/mx-master-3.910-005620.html
                 https://www.nytimes.com/wirecutter/reviews/best-wireless-mouse
                 https://www.nytimes.com/wirecutter/reviews/the-best-bluetooth-keyboard (The Best Bluetooth Keyboard)
                 https://www.rtings.com/mouse
@@ -4941,7 +4886,6 @@ Contents:
         Science:
             Sources:
                 https://bookauthority.org/books/best-science-books (The Best Science Books of All Time)
-                https://docs.google.com/spreadsheets/d/17gv8uAydcInAeflJp5FrzpfmuUhOcyhBcutaZwVMans (Science communication Youtube channels)
                 https://en.wikipedia.org/wiki/Abiogenesis (Abiogenesis Origin of life)
                 https://en.wikipedia.org/wiki/Best_science_book_ever (Best science book ever)
                 https://en.wikipedia.org/wiki/Big_History (Big History is an academic discipline that examines history from the Big Bang to the present.)
@@ -5235,7 +5179,6 @@ Contents:
                         /add https://www.to-rss.xyz/wikipedia/current_events
 
                 Google News:
-                    https://newsmap-js.herokuapp.com
                     https://news.google.com?ned=in&gl=IN&hl=en-IN&num=1&topic=h (India)
                     https://news.google.com/local/section/geo/Mumbai/Mumbai,%20Maharashtra?ned=in&hl=en-IN&gl=IN (Mumbai)
                     https://news.google.com/topics/CAAqBwgKMOXWjQswrYGgAw?hl=en-IN&gl=IN&ceid=IN:en (Maharashtra)
@@ -5272,7 +5215,6 @@ Contents:
                     https://hackernewstrends.com (Charts how often any topic, tool, or person has come up on Hacker News.)
                     https://hackertube.org ( YouTube built from videos recommended by HN )
                     https://hackertv.org (HN's most-recommended Youtube videos as 24/7 TV channels)
-                    https://hakkernieuws.vercel.app/top (Hakkernieuws strips HN down to just stories and favicons)
                     https://hckrnews.com (an unofficial alternative hacker news interface)
                     https://hn.algolia.com ((HackerNews Search))
                     https://hn.wilsonl.in (HackerNews Search)
@@ -5299,9 +5241,8 @@ Contents:
                     https://www.youtube.com/user/SayedSharjeel/channels
 
                 Bookmarks:
-                    Import http://Bookmarks.SharjeelSayed.com into your Browser or view online at https://pinboard.in/u:SharjeelSayed
+                    Import  into your Browser or view online at https://pinboard.in/u:SharjeelSayed
                     https://github.com/SharjeelSayed?direction=desc&sort=stars&tab=stars (Starred Github Repositories)
-                    https://stackexchange.com/users/6550/sharjeel?tab=bookmarks
                     https://cse.google.com/cse/publicurl?cx=013208504250323700475:mqurmsvnc8k (Google Custom Search Engine for Sharjeel's Bookmarks)
 
                 Tech News Notifications (iOS/Android):
@@ -5425,7 +5366,6 @@ Contents:
                 https://github.com/rShetty/awesome-podcasts
 
                 Netflix for Podcasts!
-                https://podflix.app
 
                 Podcasts for Entrepreneurs – Episode Directory
                 https://podboxer.com/explore-episodes
@@ -5455,7 +5395,6 @@ Contents:
                 https://w3techs.com/technologies/overview/email_server
                 https://www.microsoft.com/en-in/microsoft-365/business/compare-all-microsoft-365-business-products
                 https://www.migadu.com
-                https://www.rackspace.com/email-hosting/webmail/pricing
                 https://www.zoho.com/mail/zohomail-pricing.html
 
                 Fastmail.com:
@@ -5490,7 +5429,6 @@ Contents:
                 isync / mbsync:
                     https://github.com/LukeSmithxyz/mutt-wizard
                     https://isync.sourceforge.io/mbsync.html
-                    https://sourceforge.net/p/isync/isync/ci/master/tree/src/mbsync.1#l522
                     https://wiki.archlinux.org/title/Isync
 
             Email Clients:
@@ -5512,7 +5450,6 @@ Contents:
                     https://github.com/mailmate/mailmate_manual/wiki/Microsoft-Exchange
                     https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=mailmate&sort=byPopularity&type=all
                     https://lists.freron.com/listinfo/mailmate
-                    https://tyler.io/additional-mailmate-tips
                     https://www.youtube.com/playlist?list=PLC4ZkBr87CO0jmrQvGQ77t44tCT-xklqU (MailMate: The Killer Email App for Mac OS)
 
             Tlds:
@@ -5528,7 +5465,6 @@ Contents:
                 https://www.freenom.com
                 https://www.hayksaakian.com/most-popular-tlds
                 https://www.icdsoft.com/blog/what-are-the-most-popular-tlds-domain-extensions
-                https://www.spamhaus.org/statistics/tlds
 
         Backup:
             Sources:
@@ -5619,7 +5555,6 @@ Contents:
 
         VPN:
             Sources:
-                https://anonymousplanet.org (The Hitchhiker's Guide to Online Anonymity)
                 https://github.com/anderspitman/awesome-tunneling (List of ngrok alternatives and other ngrok-like tunneling software and services. Focus on self-hosting)
                 https://github.com/fivefilters/block-ads (https://blockads.fivefilters.org Web page to test ad blocking and encourage use of blockers. )
                 https://github.com/topics/tunnel?o=desc&s=stars
@@ -5677,7 +5612,7 @@ Contents:
                 https://github.com/Igglybuff/awesome-piracy
                 https://github.com/Igglybuff/awesome-piracy (A curated list of awesome warez and piracy links)
                 https://github.com/magicoflolis/Reddit-Piracy-Megathread
-                https://github.com/movie-web/movie-web (https://movie-web.app A small web app for watching movies and shows easily from various torrent sites)
+                 (https://movie-web.app A small web app for watching movies and shows easily from various torrent sites)
                 https://github.com/ngosang/trackerslist (Updated list of public BitTorrent trackers)
                 https://github.com/popcorn-official/popcorn-desktop (https://popcorntimeapp.netlify.app Popcorn Time is a multi-platform, free software BitTorrent client that includes an integrated media player ( Windows / Mac / Linux ) A Butter-Project Fork)
                 https://torrentfreak.com/top-torrent-sites (Top 10 Most Popular Torrent Sites 2025)
@@ -5704,7 +5639,6 @@ Contents:
         BackPacks:
             Sources:
                 https://docs.google.com/spreadsheets/d/18diE8YJ-1XTLLFuu-tOGsvf3BpiEg7cLZa8rjToCQn4 (Copy of Onebag (publicly editable version))
-                https://docs.google.com/spreadsheets/d/1fiwY3_R5_GpL5QZXMp-DY2t225OjUKEQ80lT27NVKUU ("One Bag" Travel Backpack Comparison)
                 https://docs.google.com/spreadsheets/d/1fSt_sO1s7moXPHbxBCD3JIKPa8QIZxtKWYUjD6ElZ-c (Onebag Options Spreadsheet)
                 https://jeremymaluf.com/onebag (Indefinite backpack travel)
                 https://news.ycombinator.com/item?id=13369197 (Ask HN: Do you carry a backpack? Which one?)
@@ -5741,7 +5675,6 @@ Contents:
         Health Trackers:
             Sources:
                 https://autosleepapp.tantsissa.com (World's First & Best Sleep Tracker for Apple Watch)
-                https://github.com/NoopApp/noop (Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription. )
                 https://www.bevel.health (Bevel Health – Make sense of your health data, from wearables to bloodwork, and everything in between.)
                 https://www.freestyle.abbott/en-in/products/freestyle-libre-2.html (Abbott FreeStyle Libre 2 Continuous Glucose Monitoring System)
                 https://www.ultrahuman.com/in/ring (Ultrahuman Ring)
@@ -5761,7 +5694,6 @@ Contents:
                 https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles
                 https://en.wikipedia.org/wiki/List_of_best-selling_PC_games
                 https://en.wikipedia.org/wiki/List_of_best-selling_video_games
-                https://en.wikipedia.org/wiki/List_of_most-played_video_games_by_player_count
                 https://store.steampowered.com/stats
                 https://store.steampowered.com/tags/en/Strategy/#p=0&tab=TopSellers (Top selling Strategy Games)
                 https://store.steampowered.com/tags/en/Turn-Based%20Strategy/#p=0&tab=TopSellers (Top selling Turn Based Strategy Games)
@@ -5917,7 +5849,6 @@ Contents:
 
             Rolex:
                 Sources:
-                    https://en.Wikipedia.Org/Wiki/Sae_904l_Stainless_Steel (Sae 904l Stainless Steel)
                     https://quillandpad.Com/2024/02/13/Rolex-Case-Study-How-Many-Watches-And-How-Much-Money-Does-Rolex-Make-2 (Rolex Case Study: How Many Watches And How Much Money Does Rolex Make?)
                     https://teddybaldassarre.com/blogs/watches/most-expensive-rolex-watches (The Most Expensive Rolex Watches: Current Collection and All-Time)
                     https://Www.Rolexmagazine.Com/2009/03/Reinhold-Messner-Rolex-Explorer-Mark-Ii.Html (The Complete History Of The Rolex Explorer Ii)
@@ -6001,7 +5932,6 @@ Contents:
                 https://en.wikipedia.org/wiki/Luxury_goods (Luxury goods)
                 https://en.wikipedia.org/wiki/Pantone#Color_of_the_Year (Pantone Color of the Year)
                 https://leathertainment.notion.site (Tanner’s Club - Leather Brand Guide)
-                https://realstyle.therealreal.com/trr-full-resale-report-2024 (The RealReal’s FULL 2024 Resale Report)
                 https://www.cushmanwakefield.com/en/belgium/news/2025/11/londons-new-bond-street-most-expensive-retail-destination-in-the-world (most expensive retail destination in the world,)
                 https://www.juliusbaer.com/en/media/news-portal/julius-baer-publishes-global-wealth-and-lifestyle-report-2026 (Julius Baer publishes Global Wealth and Lifestyle Report 2026)
                 https://www.looria.com/reddit/BuyItForLife/brand-popularity (The most popular brands on r/BuyItForLife)
