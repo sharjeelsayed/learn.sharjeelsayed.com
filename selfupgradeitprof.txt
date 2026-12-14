@@ -1858,18 +1858,13 @@ Contents:
                     https://tutorialsdojo.com/aws-study-path-notes (AWS Exam Study Guides)
 
                 AWS provided resources:
-                    https://aws.amazon.com/certification (AWS Certification Official Page)
                     https://aws.amazon.com/certification/certified-solutions-architect-associate (AWS Certified Solutions Architect – Associate)
                     https://aws.amazon.com/certification/certified-solutions-architect-professional (AWS Certified Solutions Architect - Professional Learn more about this certification and AWS resources that can help you prepare)
-                    https://aws.amazon.com/getting-started/hands-on (Find the hands-on tutorials for your AWS needs)
+                    https://aws.amazon.com/getting-started/hands-on (Hands-on Tutorials .Get started with step-by-step tutorials that help you start building on AWS)
                     https://aws.amazon.com/training/learn-about (Learning by Role or Solution)
                     https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf (AWS Certified Solutions Architect - Associate (SAA-C03) Exam Guide)
-                    https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf (AWS Certified Solutions Architect – Associate (SAA-C02) Exam Guide)
-                    https://explore.skillbuilder.aws/learn (Your learning center to build in-demand cloud skills)
                     https://explore.skillbuilder.aws/learn/course/external/view/elearning/14760/exam-prep-aws-certified-solutions-architect-associate-saa-c03 (Exam Prep Standard Course: AWS Certified Solutions Architect - Associate (SAA-C03))
-                    https://explore.skillbuilder.aws/learn/course/external/view/elearning/14776/exam-prep-aws-certified-solutions-architect-associate-saa-c03-with-practice-material (Exam Prep Enhanced Course: AWS Certified Solutions Architect - Associate (SAA-C03))
-                    https://skillbuilder.aws (Learn from AWS experts and build in-demand cloud skills your way)
-                    https://www.aws.training (The only set of training programs and offerings built by the experts at AWS.)
+                    https://skillbuilder.aws/search?showRedirectNotFoundBanner=true&page=1&pageSize=50&examCertificationName=AWS+Certified+Solutions+Architect+-+Associate (AWS Certified Solutions Architect - Associate (SAA-C03 - English) Resources)
 
             Free AWS Labs:
                 https://run.qwiklabs.com/catalog?keywords=introduction&locale=&cloud%5B%5D=AWS&format%5B%5D=any&level%5B%5D=any&duration%5B%5D=any&price%5B%5D=free&modality%5B%5D=any&language%5B%5D=any
