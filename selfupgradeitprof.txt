@@ -1823,7 +1823,6 @@ Contents:
                     https://youtu.be/jZAvKgqlrjY?si=TnIp-msta3wnKj9o (AWS re:Invent 2018: Your Virtual Data Center: VPC Fundamentals and Connectivity Options (NET201) by Gina Maris Amazon Web Services)
 
                 IAM:
-                    https://aws.permissions.cloud
                     https://aws.permissions.cloud (AWS IAM Policy Generator)
                     https://awspolicygen.s3.amazonaws.com/policygen.html (The AWS Policy Generator is a tool that enables you to create policies that control access to Amazon Web Services (AWS) )
                     https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_aws-services-that-work-with-iam.html (AWS services that work with IAM)
@@ -1876,8 +1875,8 @@ Contents:
                 https://www.wellarchitectedlabs.com
 
             AWS Sandbox Playground:
+                https://help.pluralsight.com/hc/en-us/sections/24175049213332-Hands-on-playground (The Hands-on Playground is a space to explore cloud services in real, live practice environments. The playground contains cloud sandboxes, instant terminal, cloud servers, and AI sandboxes.)
                 https://kodekloud.com/playgrounds (KodeKloud Playgrounds. Playgrounds are sandboxed Cloud and DevOps environments for you to experience without fear of failure)
-                https://learn.acloud.guru/cloud-playground/cloud-sandboxes (Build skills across hundreds of cloud services in real AWS, Azure and GCP sandboxes Cloud along with courses, )
                 https://portal.tutorialsdojo.com/product/playcloud-sandbox-aws (The PlayCloud Sandbox is an isolated AWS environment where you can confidently experiment and run applications.)
                 https://www.whizlabs.com/labs/sandbox (A secure, isolated, contained environment.)
 
@@ -3424,8 +3423,8 @@ Contents:
                 https://jpsapi.wirelesspowerconsortium.com/products/qi (Products that have been certified to meet the Qi standard for safety and interoperability are issued a certified ID number and are included in the Wireless Power Consortium Product Database. The best way to ensure that a product is certified is to check to see if it’s in this database.)
                 https://receive-sms-free.cc (Receive SMS online anonymously and fast, without register or a mobile phone)
                 https://www.kodeco.com (Learn iOS and Swift, Android and Kotlin & Dart and Flutter development with the largest and highest-quality catalog of video courses and books on the Internet.)
-                https://youtu.be/sfyL4BswUeE?si=FYws2nUrsemB-Y8f (Smartphone Awards 2025! by Marques Brownlee)
-                https://youtu.be/ZdO82BBni0M?si=4iElP5SXg9fIRqHS (Which SMARTPHONES Do We Actually Use? 2025/26 Edition ft. MKBHD, Linus Tech Tips + More by SuperSaf)
+                https://youtu.be/FKPw0JcmFrE?si=t7CBt73gYNoOdxXN (Smartphone Awards 2026! by Marques Brownlee)
+                https://youtu.be/Po5nhnlLKns?si=fkcB7xy6Hln722ot (Which Smartphones Do We Actually Use? 2026/2027 Edition ft. Mkbhd, Linus Tech Tips + More by SuperSaf)
 
             iOS:
                 Sources:
@@ -5831,9 +5830,9 @@ Contents:
                 https://www.styxwatch.com ( STYX Watch Protection film for watches)
                 https://www.watchpro.com/rolex-patek-and-ap-tighten-secondary-market-grip (Morgan Stanley’s second quarter report)
                 https://youtu.be/9_QsCLYs2mY?si=8b8_Vq0c2OoUS6XY (How a Mechanical Watch Works by Animagraffs)
+                https://youtu.be/ahJHDtXkoG4?si=VCBbq5wAZIcoBKjm (Our Most Worn Watches of the Year for 2026 (Over 40 Creators Featured) by Teddy Baldassarre)
                 https://youtu.be/e81aZ-qYzrE?si=QwgPesgnTKv5k0KA (Watches That Changed The Industry Forever by Teddy Baldassarre)
                 https://youtu.be/fMncXiA-AuE (Tachymeter Explained! (5 examples) by Erik Ternsjö)
-                https://youtu.be/kRJWASDPBls?si=frjxvVWe0lhgPwJx (Our Most Worn Watches Of The Year for 2025 (35 Creators Featured) by Teddy Baldassarre)
                 https://youtu.be/PHis9l8cJks (75 Watch Terms You Need to Know - A Crash Course to Watch Collecting Terminology by Teddy Baldassarre)
                 https://youtu.be/Sy4wusLxTBo (How to Use a Slide Rule on a Watch | Breitling Navitimer by Crown & Caliber by Hodinkee)
 
