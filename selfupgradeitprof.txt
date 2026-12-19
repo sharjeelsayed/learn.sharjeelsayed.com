@@ -3465,6 +3465,7 @@ Contents:
                 https://github.com/owainlewis/awesome-artificial-intelligence (A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers. )
                 https://github.com/topics/llm (Large Language Model GitHub Repos)
                 https://labs.scale.com/leaderboard (Benchmarks for frontier, agentic, and safety capabilities)
+                https://news.ycombinator.com/item?id=50854831 (Ask HN: Technical books for learning AI?)
                 https://openrouter.ai/state-of-ai (An Empirical 100 Trillion Token Study with OpenRouter)
                 https://vettedconsumer.com/which-mac-for-local-llms-2026-buyers-guide (Which Mac Should You Buy to Run Local LLMs in 2026? A Memory-First Buyer's Guide)
                 https://wuu73.org/blog/aiguide1.html (How I Code with AI on a budget/free)
@@ -5194,7 +5195,7 @@ Contents:
                         https://www.reddit.com/r/dataisbeautiful/comments/18fvw7v/oc_top_50_subreddits_with_the_most_new_posts_per ([OC] Top 50 subreddits with the most new posts per day and most comments per post (December 2023))
 
                     Subscriptions:
-                        https://old.reddit.com/r/ABCDesis+AWSCertifications+Android+AppHookup+AppleWatch+AskHistorians+Cartier+DataHoarder+Documentaries+ExperiencedDevs+Flights+GalaxyS24Ultra+IndiaInvestments+Louisvuitton+ManyBaggers+Piracy+Terraform+TheHermesGame+Ubuntu+Watches+androidapps+announcements+ansible+apple+appletv+askscience+audemarspiguet+aws+bangalore+beta+books+booksuggestions+compsci+cybersecurity+dataisbeautiful+delhi+developersIndia+devops+diabetes+digitalnomad+docker+dubai+fragrance+geopolitics+history+hyderabad+iPhoneDuo+iPhoneFold+india+ipad+iphone+jewelry+kubernetes+learnprogramming+linux+linuxadmin+mac+macapps+malefashionadvice+movies+mumbai+netsec+networking+onebag+osx+patekphilippe+programming+qatar+rolex+samsung+science+solotravel+suggestmeabook+technews+technology+television+todayilearned+travel+usefulscripts+watchesindia+webdev+whoop+worldnews
+                        https://old.reddit.com/r/ABCDesis+AWSCertifications+Android+AppHookup+AppleWatch+AskHistorians+Cartier+Crysis+DataHoarder+Documentaries+ExperiencedDevs+Flights+GalaxyS24Ultra+IndiaInvestments+Louisvuitton+ManyBaggers+PS5+Piracy+Terraform+TheHermesGame+Ubuntu+Watches+androidapps+announcements+ansible+apple+appletv+askscience+audemarspiguet+aws+bangalore+beta+books+booksuggestions+compsci+cybersecurity+dataisbeautiful+delhi+developersIndia+devops+diabetes+digitalnomad+docker+dubai+fragrance+geopolitics+history+hyderabad+iPhoneDuo+iPhoneFold+india+ipad+iphone+jewelry+kubernetes+learnprogramming+linux+linuxadmin+mac+macapps+malefashionadvice+movies+mumbai+netsec+networking+onebag+osx+patekphilippe+programming+qatar+rolex+samsung+science+solotravel+suggestmeabook+technews+technology+television+todayilearned+travel+usefulscripts+watchesindia+webdev+whoop+worldnews
 
                 Hacker News:
                     https://apps.apple.com/us/app/hack-for-hacker-news-developer/id1464477788
